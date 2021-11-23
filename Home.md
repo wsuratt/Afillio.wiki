@@ -1,1 +1,1 @@
-Welcome to the Afillio wiki!
+[Getting started](https://github.com/wsuratt/Afillio/wiki/Getting-started)
