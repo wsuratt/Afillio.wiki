@@ -13,3 +13,5 @@ Getting started
 6. Run rake db:migrate
 
 7. Run yarn install --check-files
+
+8. Add master.key to config folder
